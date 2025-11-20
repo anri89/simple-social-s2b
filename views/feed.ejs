@@ -12,19 +12,26 @@
     <form method="POST" action="/posts">
       <textarea name="content" rows="3" cols="40" required></textarea><br /><br />
       <button type="submit">Post</button>
+
     </form>
 
     <h2>All posts</h2>
+
     <% if (posts.length === 0) { %>
       <p>No posts yet.</p>
+      
     <% } %>
 
     <ul>
       <% posts.forEach(function(post){ %>
         <li>
+
           <strong><%= post.author.firstname %> <%= post.author.lastname %></strong>
+
           (<%= post.createdAt.toLocaleString() %>)<br />
+
           <%= post.content %>
+
         </li>
         <hr />
       <% }); %>

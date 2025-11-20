@@ -1,10 +1,10 @@
 # Simple Social
 
-Small multi-user social web app built with Node/Express, MongoDB and EJS for S2B.
+Small multi user social web app built with Node/Express, MongoDB and EJS for S2B.
 
 ## Features
 
-- Node/Express multi-user social app
+- Node/Express multi user social app
 - Users can register, log in and stay logged in with session cookies
 - User model includes firstname and lastname
 - Profile page where the logged-in user can edit their firstname and lastname

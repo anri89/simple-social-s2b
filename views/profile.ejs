@@ -16,13 +16,19 @@
 
     <form method="POST" action="/profile">
       <label>First name:
+
         <input type="text" name="firstname" value="<%= user.firstname %>" required />
+
       </label><br /><br />
+
       <label>Last name:
         <input type="text" name="lastname" value="<%= user.lastname %>" required />
       </label><br /><br />
+      
       <p>Email: <%= user.email %></p>
+
       <button type="submit">Save changes</button>
+
     </form>
   </body>
 </html>

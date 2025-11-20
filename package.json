@@ -1,11 +1,14 @@
 {
   "name": "simple-social",
+
   "version": "1.0.0",
   "description": "Simple Social web app for S2B",
   "main": "server.js",
+
   "scripts": {
     "start": "node server.js",
     "dev": "nodemon server.js"
+
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
@@ -14,7 +17,9 @@
     "express": "^4.19.0",
     "express-session": "^1.18.0",
     "mongoose": "^8.4.0"
+
   },
+  
   "devDependencies": {
     "nodemon": "^3.1.0"
   }
