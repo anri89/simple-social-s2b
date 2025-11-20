@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Admin</title>
+  </head>
+  <body>
+    <%- include('partials_header') %>
+
+
+    <h2>Admin dashboard</h2>
+
+    <h3>All users</h3>
+    <ul>
+      <% users.forEach(function(user){ %>
+        <li>
+          <strong><%= user.firstname %> <%= user.lastname %></strong>
+          - <%= user.email %>
+          <% if (user.isAdmin) { %>(admin)<% } %>
+
+          <% if (!user.isAdmin) { %>
+            <form method="POST" action="/admin/users/<%= user._id %>/delete" style="display:inline;">
+              <button type="submit">Delete user</button>
+            </form>
+          <% } %>
+        </li>
+      <% }); %>
+    </ul>
+
+    <h3>All posts</h3>
+    <ul>
+      <% posts.forEach(function(post){ %>
+        <li>
+          <strong><%= post.author.firstname %> <%= post.author.lastname %></strong>
+          (<%= post.createdAt.toLocaleString() %>)<br />
+          <%= post.content %>
+          <form method="POST" action="/admin/posts/<%= post._id %>/delete" style="display:inline;">
+            <button type="submit">Delete</button>
+          </form>
+        </li>
+      <% }); %>
+    </ul>
+  </body>
+</html>
